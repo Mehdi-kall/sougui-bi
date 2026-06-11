@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_CtDTcADjEfGFMfXx-tzqKg" name="Revenus_par_client" dataPackage="_CtD6gADjEfGFMfXx-tzqKg" Server="Localhost 127.0.0.1" FilePath="C:/Users/mehdi/Downloads/wetransfer_artisanat-zip_2026-01-21_0929/artisanat/artisanat/Bilan B2B/Bilan B2B.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FooterValue="0" LimitValue="0" FirstLineCaption="true" SheetName="Revenus par client" firstColumn="1" lastColumn="4" thousandSeparator="','" decimalSeparator="'.'" sheetList="Revenus par client:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_CtD6gADjEfGFMfXx-tzqKg" name="default" dataManager="_CtDTcADjEfGFMfXx-tzqKg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_CtD6gQDjEfGFMfXx-tzqKg" id="_zCBlAADiEfGFMfXx-tzqKg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CtD6ggDjEfGFMfXx-tzqKg" label="Client" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CtD6gwDjEfGFMfXx-tzqKg" label="Total_en_DT" length="9" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CtD6hADjEfGFMfXx-tzqKg" label="Nombre_de_marches" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CtD6hQDjEfGFMfXx-tzqKg" label="_CA" length="20" precision="19" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

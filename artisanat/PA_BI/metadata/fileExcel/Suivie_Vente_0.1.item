@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_WCKyoABiEfGjTq1The91OQ" name="Suivie_Vente" dataPackage="_WCKyoQBiEfGjTq1The91OQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/mehdi/Downloads/wetransfer_artisanat-zip_2026-01-21_0929/artisanat/artisanat/etat achats ventes 2023-2024.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="6" FirstLineCaption="true" SheetName="Suivi des Ventes" firstColumn="2" lastColumn="23" thousandSeparator="','" decimalSeparator="'.'" sheetList="Suivi des Ventes:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+    <sheetColumns>I</sheetColumns>
+    <sheetColumns>J</sheetColumns>
+    <sheetColumns>K</sheetColumns>
+    <sheetColumns>L</sheetColumns>
+    <sheetColumns>M</sheetColumns>
+    <sheetColumns>N</sheetColumns>
+    <sheetColumns>O</sheetColumns>
+    <sheetColumns>P</sheetColumns>
+    <sheetColumns>Q</sheetColumns>
+    <sheetColumns>R</sheetColumns>
+    <sheetColumns>S</sheetColumns>
+    <sheetColumns>T</sheetColumns>
+    <sheetColumns>U</sheetColumns>
+    <sheetColumns>V</sheetColumns>
+    <sheetColumns>W</sheetColumns>
+    <sheetColumns>X</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_WCKyoQBiEfGjTq1The91OQ" name="default" dataManager="_WCKyoABiEfGjTq1The91OQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_WCKyogBiEfGjTq1The91OQ" id="_H_b3sABiEfGjTq1The91OQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyowBiEfGjTq1The91OQ" label="Societe" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKypABiEfGjTq1The91OQ" label="Nom_du_client" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKypQBiEfGjTq1The91OQ" label="N_Facture" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKypgBiEfGjTq1The91OQ" label="Date_de_facture" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKypwBiEfGjTq1The91OQ" label="Montant_HT" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyqABiEfGjTq1The91OQ" label="Taux_de_TVA" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyqQBiEfGjTq1The91OQ" label="Timbre" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyqgBiEfGjTq1The91OQ" label="Montant_de_la_TVA" length="23" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyqwBiEfGjTq1The91OQ" label="Montant_TTC" length="23" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyrABiEfGjTq1The91OQ" label="Retenue_a_la_source" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyrQBiEfGjTq1The91OQ" label="Versements_effectues_par_le_client" length="27" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyrgBiEfGjTq1The91OQ" label="Reste_du" length="16" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyrwBiEfGjTq1The91OQ" label="Action_a_effectuer" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKysABiEfGjTq1The91OQ" label="Delai_de_paiement_accorde_au_client" length="47" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKysQBiEfGjTq1The91OQ" label="Date_d_echeance" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKysgBiEfGjTq1The91OQ" label="Date_de_paiement_total_de_la_facture" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyswBiEfGjTq1The91OQ" label="Retard_de_paiement__en_jours" length="37" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKytABiEfGjTq1The91OQ" label="mode_de_reglement" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKytQBiEfGjTq1The91OQ" label="Date_de_la_premiere_relance" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKytgBiEfGjTq1The91OQ" label="Date_de_la_deuxieme_relance" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKytwBiEfGjTq1The91OQ" label="Penalite_et_majoration_de_paiement" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WCKyuABiEfGjTq1The91OQ" label="Commentaire" length="81" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
